@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 
-const API = 'http://localhost:5000';
+const API = 'https://shared-gallery-1.onrender.com';
 
 const Cmp3 = (props) => {
   const [token, setToken] = useState(() => localStorage.getItem('token') || '');

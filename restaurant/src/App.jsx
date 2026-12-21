@@ -5,7 +5,7 @@ import Cmp3 from './cmp3';
 const App = () => {
   const[data,setData]=useState([]);
   function dataUpdate(){
-    fetch('http://localhost:5000')
+    fetch('https://shared-gallery-1.onrender.com')
     .then((res)=>res.json())
     .then((result)=>setData(result))
     .catch((err)=>console.error(err));
